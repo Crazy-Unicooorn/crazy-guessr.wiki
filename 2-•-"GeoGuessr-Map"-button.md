@@ -1,6 +1,6 @@
 # Overview
 
-In addition to the **Training Cards** feature, many tips in CrazyGuessr also include a **GeoGuessr Map** button. This button redirects users to a specific map in GeoGuessr that’s related to the tip, offering a practical way to apply and test the knowledge learned through CrazyGuessr exercises.
+In addition to the **Training Cards** feature, some tips in CrazyGuessr also include a **GeoGuessr Map** button. This button redirects users to a specific map in GeoGuessr that’s related to the tip, offering a practical way to apply and test the knowledge learned through CrazyGuessr exercises.
 
 The combination of **Training Cards** and the **GeoGuessr Map** feature provides a comprehensive learning system: users first practice with targeted flashcards, then immediately apply what they've learned in an actual GeoGuessr game environment. This approach strengthens the connection between learning and real-world application, making it an even more effective training method.
 
