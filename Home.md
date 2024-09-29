@@ -55,6 +55,6 @@ In addition to the Training Cards, many tips include a **GeoGuessr Map** button,
 
 ## Conclusion
 
-CrazyGuessr is designed to be your comprehensive training hub for improving at GeoGuessr. With an **interactive map**, **worldwide tips**, **country-specific clues**, **Training Cards**, and links to **GeoGuessr Maps**, you have all the tools needed to become a GeoGuessr master.
+CrazyGuessr is designed to be your comprehensive training hub for improving at GeoGuessr. With an **interactive map**, **worldwide tips**, **country-specific clues aimed at region-guessing**, **Training Cards**, and links to **GeoGuessr Maps**, you have all the tools needed to become a GeoGuessr master.
 
 Explore the world through our tips and training tools, and start improving your game today!
