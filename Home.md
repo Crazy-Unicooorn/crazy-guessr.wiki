@@ -9,7 +9,11 @@ If you're looking for a list of all the tips featured in CrazyGuessr, you're loo
 The **CrazyGuessr** homepage is designed to be both interactive and educational. Here's what you can expect:
 
 ### 1. Interactive World Map
-The homepage features an **interactive SVG map of the world** that serves as the central navigation tool for the site. This map allows users to quickly access subpages dedicated to **specific countries** where street view is available in GeoGuessr. If this is not working for you, you can add /#/ to the URL, followed by the country's [ISO 3166 Code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2?oldformat=true) (i.e., `/#/jp` for the page about Japan).
+
+![image](https://github.com/user-attachments/assets/35836a7b-95d9-4164-b3cf-1beea3a3a19e)
+
+The homepage features an **interactive SVG map of the world** that serves as the central navigation tool for the site. This map allows users to quickly access subpages dedicated to **specific countries** where street view is available in GeoGuessr.
+If this is not working for you, you can add /#/ to the URL, followed by the country's [ISO 3166 Code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2?oldformat=true) (i.e., `/#/jp` for the page about Japan).
 
 #### Key Features of the Interactive Map:
 - **Click to Navigate:** Clicking on a country will take you directly to its subpage, which includes tips and clues specifically tailored to identifying regions, cities, and landmarks within that country.
