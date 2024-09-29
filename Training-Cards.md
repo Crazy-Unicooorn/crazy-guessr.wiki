@@ -15,7 +15,7 @@ Here’s a breakdown of the flashcard interface:
    - Note that this will NOT reset your session! You can keep going as long as you don't leave the page.
 
 3. **Middle: Challenge/Answer**  
-   - **Front (Challenge)**: The information or image the user needs to study, like a map of Japanese prefectures or an important street view clue.  
+   - **Front (Challenge)**: The information or image the user needs to study.  
    - **Back (Answer)**: The correct answer to the challenge, shown after the user clicks the "Reveal" button.
 
 4. **Bottom: Action Buttons**  
