@@ -1,4 +1,4 @@
-Welcome to the **CrazyGuessr Wiki**—your ultimate guide to mastering GeoGuessr with a focus on regional clues, geography-based tips, and engaging training tools. Whether you're a beginner or an experienced player, CrazyGuessr offers resources to sharpen your skills through interactive learning and practical gameplay.
+Welcome to the **CrazyGuessr Wiki**
 
 If you're looking for a list of all the tips featured in CrazyGuessr, you're looking for the [Index](https://github.com/Crazy-Unicooorn/crazy-guessr?tab=readme-ov-file#-index-of-training-cards-available).
 
