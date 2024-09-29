@@ -1,18 +1,8 @@
 # Overview
 
-In addition to the **Training Cards** feature, some tips in CrazyGuessr also include a **GeoGuessr Map** button. This button redirects users to a specific map in GeoGuessr that’s related to the tip, offering a practical way to apply and test the knowledge learned through CrazyGuessr exercises.
+In addition to the **Training Cards** feature, some tips in CrazyGuessr also include a **GeoGuessr Map** button located near the **Training Cards** button. This button redirects users to a specific map in GeoGuessr that’s related to the tip, offering a practical way to apply and test the knowledge learned through CrazyGuessr exercises.
 
 The combination of **Training Cards** and the **GeoGuessr Map** feature provides a comprehensive learning system: users first practice with targeted flashcards, then immediately apply what they've learned in an actual GeoGuessr game environment. This approach strengthens the connection between learning and real-world application, making it an even more effective training method.
-
----
-
-# How It Works
-
-The **GeoGuessr Map** button is located near the **Training Cards** button, often in sections related to country-specific tips or location-identifying strategies. For example, on the **Japan** page, the button might direct users to a **Japan-specific GeoGuessr map** where they can practice locating prefectures or recognizing unique street view clues.
-
-- **Redirect to Relevant Maps:** Clicking the **GeoGuessr Map** button opens the corresponding map on GeoGuessr, allowing users to put their knowledge into action by playing rounds in locations related to the tips they've just studied.
-  
-- **Testing in a Game Environment:** The goal of this button is to help users confront their new knowledge in a context that closely mimics the real GeoGuessr game. This is where they can see how well they can identify features like road signs, landscapes, or other clues they've been training with.
 
 ---
 
