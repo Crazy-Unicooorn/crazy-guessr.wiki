@@ -49,18 +49,6 @@ In addition to the Training Cards, many tips include a **GeoGuessr Map** button,
 
 ---
 
-## Cognitive Science Behind CrazyGuessr
-
-CrazyGuessr incorporates several learning principles to help you improve faster and retain information more effectively:
-
-1. **Active Recall and Flashcards:** Using **Training Cards**, you are forced to retrieve information from memory (active recall), which has been shown to be one of the most effective learning methods.
-  
-2. **Contextual Learning with GeoGuessr Maps:** The inclusion of **GeoGuessr Map buttons** allows you to apply your newly learned skills in a real-world game scenario, leveraging the cognitive principle of **context-dependent recall**—you remember better when practicing in the same environment where you’ll be tested.
-
-3. **Adaptive Learning:** The flashcards use an algorithm that adjusts based on your personal feedback (Wrong, Suspend, Correct). This ensures that the system “learns” your weaknesses and focuses more on areas where you need improvement, optimizing your learning experience.
-
----
-
 ## Conclusion
 
 CrazyGuessr is designed to be your comprehensive training hub for improving at GeoGuessr. With an **interactive map**, **worldwide tips**, **country-specific clues**, **Training Cards**, and links to **GeoGuessr Maps**, you have all the tools needed to become a GeoGuessr master.
