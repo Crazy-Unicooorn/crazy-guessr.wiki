@@ -1,5 +1,7 @@
 Welcome to the **CrazyGuessr Wiki**—your ultimate guide to mastering GeoGuessr with a focus on regional clues, geography-based tips, and engaging training tools. Whether you're a beginner or an experienced player, CrazyGuessr offers resources to sharpen your skills through interactive learning and practical gameplay.
 
+If you're looking for a list of all the tips featured in CrazyGuessr, you're looking for the [Index](https://github.com/Crazy-Unicooorn/crazy-guessr?tab=readme-ov-file#-index-of-training-cards-available).
+
 ---
 
 ## Homepage Overview
@@ -7,32 +9,27 @@ Welcome to the **CrazyGuessr Wiki**—your ultimate guide to mastering GeoGuessr
 The **CrazyGuessr** homepage is designed to be both interactive and educational. Here's what you can expect:
 
 ### 1. Interactive World Map
-The homepage features an **interactive SVG map of the world** that serves as the central navigation tool for the site. This map allows users to quickly access subpages dedicated to **specific countries** where street view is available in GeoGuessr.
+The homepage features an **interactive SVG map of the world** that serves as the central navigation tool for the site. This map allows users to quickly access subpages dedicated to **specific countries** where street view is available in GeoGuessr. If this is not working for you, you can add /#/ to the URL, followed by the country's [ISO 3166 Code](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2?oldformat=true) (i.e., `/#/jp` for the page about Japan).
 
 #### Key Features of the Interactive Map:
 - **Click to Navigate:** Clicking on a country will take you directly to its subpage, which includes tips and clues specifically tailored to identifying regions, cities, and landmarks within that country.
 - **Color Legend:** The map is color-coded based on street view availability and driving orientation:
   - **Right-side Driving:** Countries where driving is on the right.
   - **Left-side Driving:** Countries where driving is on the left.
-  - **Trekket Only:** Countries with trekket (limited street view coverage like parks or museums).
+  - **Trekkers Only:** Countries with trekkers (limited street view coverage like parks or museums).
   - **Upcoming Street View:** Countries where street view is expected but not yet available.
   - **No Street View:** Countries without any street view coverage in GeoGuessr.
   
 This map provides a quick overview of global coverage and helps players strategize based on regional differences in driving orientation or available street view.
 
 ### 2. Worldwide Tips Section
-Below the map, you will find the **Worldwide Tips** section, which contains general tips that apply to street view across multiple countries. This section covers broad but crucial topics to help you recognize universal clues while playing GeoGuessr, such as:
-- **National Flags:** Learn how to recognize and associate different countries with their flags, especially in urban areas or near public buildings.
-- **Internet Domain Codes:** Understand how top-level domain extensions (like `.jp` for Japan, `.br` for Brazil) can give you immediate hints about the country you’re in.
-- **Global Signs and Symbols:** Familiarize yourself with signs like road markings, speed limits, or pedestrian signs that may appear worldwide but offer subtle differences by region.
-
-These worldwide tips are essential for making quick, informed guesses when you’re in unfamiliar areas.
+Below the map, you will find the **Worldwide Tips** section, which contains general tips that apply to street view across multiple countries. This section covers broad but crucial topics to help you recognize universal clues while playing GeoGuessr, such as National Flags, Internet Domain Codes: (like `.jp` for Japan, `.br` for Brazil)...
 
 ---
 
 ## Country-Specific Subpages
 
-Every country with street view coverage has its own dedicated page, which can be accessed through the interactive map. Each **country-specific subpage** provides tips and clues tailored to that region. Here's what you can expect on these pages:
+Every country with street view coverage has its own dedicated page, which can be accessed through the interactive map or by typing the URL. Each **country-specific subpage** provides tips and clues tailored to that region. Here's what you can expect on these pages:
 
 ### 1. Regional Clues and Strategies
 For each country, you’ll find a breakdown of important regional clues to help you identify not just the country, but also the **specific regions within it**. This might include:
@@ -48,7 +45,7 @@ On each country page, you will find **Training Cards** to help you memorize spec
 The **Training Cards** system uses adaptive learning to help you strengthen weak points while reinforcing what you already know.
 
 ### 3. GeoGuessr Map Button
-In addition to the Training Cards, many pages include a **GeoGuessr Map** button, which redirects you to a related GeoGuessr map where you can test your knowledge in real-game scenarios. This button ensures you get **real-world application** of the clues and facts you’ve learned, helping you refine your skills through actual gameplay.
+In addition to the Training Cards, many tips include a **GeoGuessr Map** button, which redirects you to a related GeoGuessr map where you can test your knowledge in real-game scenarios. This button ensures you get **real-world application** of the clues and facts you’ve learned, helping you refine your skills through actual gameplay.
 
 ---
 
