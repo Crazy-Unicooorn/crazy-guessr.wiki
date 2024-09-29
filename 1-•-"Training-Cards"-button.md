@@ -2,9 +2,12 @@
 
 The **Training Cards** feature in CrazyGuessr offers an interactive way to improve your GeoGuessr knowledge through spaced repetition and active recall. Each **Training Card** is a mini-exercise that helps users memorize and internalize tips related to GeoGuessr locations, street view clues, and regional identifiers.
 
-When a user clicks on the **Training Cards** button near a tip (e.g., under the "Locate Prefectures" section in the Japan page), a modal window opens to present a random flashcard from the relevant **training set**. The flashcard shows the **front side** of the card, which contains the challenge, and the user has to guess the answer before revealing the **back side**. Once the answer is revealed, the user provides personal feedback on their performance.
+When a user clicks on the **Training Cards** button near a tip, a modal window opens to present a random flashcard from the relevant **training set**. The flashcard shows the **front side** of the card, which contains the challenge, and the user has to guess the answer before revealing the **back side**. Once the answer is revealed, the user provides personal feedback on their performance.
 
 ### Card Structure
+
+![screenshots](https://github.com/user-attachments/assets/526c6d9f-b4bb-490e-bc20-0131d599ba78)
+
 Here’s a breakdown of the flashcard interface:
 1. **Top Left: Statistics**  
    - **Best Streak**: The user's longest streak of correct answers during the [current session](https://github.com/Crazy-Unicooorn/crazy-guessr/wiki/Training-Cards#sessions).
