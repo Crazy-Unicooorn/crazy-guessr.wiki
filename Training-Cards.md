@@ -7,7 +7,7 @@ When a user clicks on the **Training Cards** button near a tip (e.g., under the 
 ### Card Structure
 Here’s a breakdown of the flashcard interface:
 1. **Top Left: Statistics**  
-   - **Best Streak**: The user's longest streak of correct answers during the current session.
+   - **Best Streak**: The user's longest streak of correct answers during the [current session](https://github.com/Crazy-Unicooorn/crazy-guessr/wiki/Training-Cards#sessions).
    - **Correct Answers**: The number of correct answers given in the session.
    - **Wrong Answers**: The number of wrong answers given in the session.
    
@@ -51,7 +51,7 @@ The **Training Cards** system is built upon principles of **cognitive science** 
 **Active recall** is the process of retrieving information from memory without cues. When users see the front of the card and try to remember the back (the answer), they are forced to actively recall the information. This method has been proven to strengthen memory retention far more effectively than passive review methods like rereading or simple exposure.
 
 ### Spaced Repetition
-While CrazyGuessr doesn’t yet employ a long-term spaced repetition system (like Anki), the card-selection algorithm simulates some aspects of it within each session. By **increasing the frequency** of difficult cards and reducing the repetition of mastered cards, users are more likely to overcome weak points without being overwhelmed by easy material.
+While CrazyGuessr doesn’t yet employ a long-term spaced repetition system (like [Anki](https://docs.ankiweb.net/background.html)), the card-selection algorithm simulates some aspects of it within each session. By **increasing the frequency** of difficult cards and reducing the repetition of mastered cards, users are more likely to overcome weak points without being overwhelmed by easy material.
 
 ### Feedback and Learning
 The **personal feedback loop** (Wrong, Suspend, Correct) not only allows the algorithm to adjust card weights but also gives users a sense of control over their learning. This feedback mechanism is crucial for **metacognition**—the process of thinking about one’s own learning—which enhances retention by making users more aware of what they do and don’t know.
