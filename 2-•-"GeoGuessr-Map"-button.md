@@ -1,6 +1,4 @@
-# Training Cards & GeoGuessr Map Button
-
-### Overview
+# Overview
 
 In addition to the **Training Cards** feature, many tips in CrazyGuessr also include a **GeoGuessr Map** button. This button redirects users to a specific map in GeoGuessr that’s related to the tip, offering a practical way to apply and test the knowledge learned through CrazyGuessr exercises.
 
@@ -8,7 +6,7 @@ The combination of **Training Cards** and the **GeoGuessr Map** feature provides
 
 ---
 
-### GeoGuessr Map Button: How It Works
+# GeoGuessr Map Button: How It Works
 
 The **GeoGuessr Map** button is located near the **Training Cards** button, often in sections related to country-specific tips or location-identifying strategies. For example, on the **Japan** page, the button might direct users to a **Japan-specific GeoGuessr map** where they can practice locating prefectures or recognizing unique street view clues.
 
@@ -18,7 +16,7 @@ The **GeoGuessr Map** button is located near the **Training Cards** button, ofte
 
 ---
 
-### Cognitive Science Behind Combining Training Cards and GeoGuessr Maps
+# Cognitive Science Behind Combining Training Cards and GeoGuessr Maps
 
 This approach leverages another key principle from **cognitive science**: **context-dependent recall**, which is the idea that memory is better retrieved when the learning context matches the test context. Here’s how this principle applies:
 
@@ -30,7 +28,7 @@ This approach leverages another key principle from **cognitive science**: **cont
 
 ---
 
-### How It All Works Together
+# How It All Works Together
 
 1. **Start with Training Cards:**  
    - Users begin by studying with **Training Cards** to memorize location-specific tips and clues. Each flashcard presents a challenge related to the feature being studied, such as recognizing road signs or understanding regional street view patterns.
@@ -43,6 +41,6 @@ This approach leverages another key principle from **cognitive science**: **cont
 
 ---
 
-### Conclusion
+# Conclusion
 
 The **GeoGuessr Map** button is an essential part of CrazyGuessr’s comprehensive training system. By allowing users to **practice and test their knowledge** in a context closely resembling the actual game, CrazyGuessr promotes more effective learning, reinforced by real-world application. When used alongside the **Training Cards**, this feature ensures that users not only memorize key facts but can also apply them confidently during gameplay.
