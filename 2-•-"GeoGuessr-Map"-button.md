@@ -6,7 +6,7 @@ The combination of **Training Cards** and the **GeoGuessr Map** feature provides
 
 ---
 
-# GeoGuessr Map Button: How It Works
+# How It Works
 
 The **GeoGuessr Map** button is located near the **Training Cards** button, often in sections related to country-specific tips or location-identifying strategies. For example, on the **Japan** page, the button might direct users to a **Japan-specific GeoGuessr map** where they can practice locating prefectures or recognizing unique street view clues.
 
