@@ -1,6 +1,8 @@
 # Random Fact Feature
 
 ### Overview
+![image](https://github.com/user-attachments/assets/ce9d5532-21e2-4265-8b3f-2269774b5b90)
+
 The **Random Fact Box** is a fun and educational feature designed to help users improve their GeoGuessr skills by learning and recalling useful geography-related facts. These facts provide hints about various countries and regions based on subtle visual cues found in the world of street view. By engaging with these facts, users will enhance their ability to recognize and remember key details, which are valuable during GeoGuessr gameplay.
 
 ### How It Works
