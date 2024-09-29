@@ -63,6 +63,6 @@ CrazyGuessr incorporates several learning principles to help you improve faster 
 
 ## Conclusion
 
-CrazyGuessr is designed to be your comprehensive training hub for improving at GeoGuessr. With an **interactive map**, **worldwide tips**, **country-specific clues**, **Training Cards**, and **GeoGuessr Map integration**, you have all the tools needed to become a GeoGuessr master.
+CrazyGuessr is designed to be your comprehensive training hub for improving at GeoGuessr. With an **interactive map**, **worldwide tips**, **country-specific clues**, **Training Cards**, and links to **GeoGuessr Maps**, you have all the tools needed to become a GeoGuessr master.
 
 Explore the world through our tips and training tools, and start improving your game today!
