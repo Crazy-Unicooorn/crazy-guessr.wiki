@@ -9,7 +9,7 @@ The **Random Fact Box** is a fun and educational feature designed to help users 
 - **Display on Load:** Each time the website is loaded, a new random fact will be shown at the top of the page.
 - **Interactivity:** You can click anywhere in the fact box to reveal a completely new fact. This makes it easy and interactive to explore more facts as you navigate through the site. See below for an overview of the facts pool.
 - **Hidden Keywords:** Most facts contain a blurred keyword, typically the name of a country. Hovering over this blurred text will reveal it, adding an element of challenge. The idea is to encourage users to recall the information before revealing it.
-- **Timed Reveal:** If a user doesn't reveal the blurred keyword within one minute, it will be automatically displayed. This ensures the information is eventually shown, even if the user doesn’t interact with it directly.
+- **Timed Reveal:** If a user doesn't reveal the blurred keyword within 2 minutes, it will be automatically displayed. This ensures the information is eventually shown, even if the user doesn’t interact with it directly.
 
 ### Device Behavior
 - **Desktop and Larger Devices:** The Random Fact Box is displayed at the top of each page, serving as a constant source of new knowledge for users exploring the site.
