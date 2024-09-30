@@ -24,3 +24,15 @@ By incorporating these random facts, CrazyGuessr becomes more than just a traini
 
 # List of all facts
 [Work In Progress]
+### Africa
+
+### Asia
+
+### Europe
+
+### North America
+
+### Oceania
+
+### South America
+
